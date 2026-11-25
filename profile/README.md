@@ -92,7 +92,7 @@
     <td valign="top">• 표정 감정 인식 모델 학습 및 얼굴 추적 기능 개발 <br>• 지식 증류 기반 3단계 위험 발화 탐지 구현<br>• 시스템 아키텍처 설계 및 백엔드와 하드웨어 API, AWS, CI/CD 구축</td>
     <td valign="top">• Voice Cloning 기반 TTS 모듈 구현<br>• LLM 연동 및 프롬프트 설계</td>
     <td valign="top">• 서비스 기획 및 핵심 기능 설계<br>• 보호자 앱 UI/UX 초기 기획 및 사용자 경험 설계<br>• Wake Word, VAD, STT 기반 음성 입력 모듈 개발</td>
-    <td valign="top">• 하드웨어 조립 및 제작<br>• Flutter 앱 프론트엔드 개발</td>
+    <td valign="top">• 하드웨어 조립 및 배선·결선 작업<br>• Flutter 앱 프론트엔드 개발</td>
   </tr>
 </table> 
  
