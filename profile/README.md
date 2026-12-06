@@ -81,11 +81,11 @@
     <td align="center" width="300"><img width="120" src="./assets/photo/menti5.png"></td>
   </tr>
   <tr>
-    <td align="center"><b>멘티1</b></td>
-    <td align="center"><b>멘티2</b></td>
-    <td align="center"><b>멘티3</b></td>
-    <td align="center"><b>멘티4</b></td>
-    <td align="center"><b>멘티5</b></td>
+    <td align="center"><b><a href="https://github.com/pimpi72">변수아</a></b></td>
+    <td align="center"><b><a href="https://github.com/2sseul">김이슬</a></b></td>
+    <td align="center"><b><a href="https://github.com/dadusdy14">강다연</a></b></td>
+    <td align="center"><b><a href="https://github.com/meoww01">김소희</a></b></td>
+    <td align="center"><b><a href="https://github.com/dagyeong724">강다경</a></b></td>
   </tr>
   <tr>
     <td valign="top">• 하드웨어 기능 개발<br>• 기기용 백엔드 API 설계 및 구현<br>• RAG 기반 기억 검색 구조 구현</td>
